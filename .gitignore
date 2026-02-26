@@ -1,0 +1,7 @@
+testes/agenda_python.db
+testes/clientes.db
+testes/phython_sql.py
+testes/referencia_SQL.sql
+__pycache__/sql_funcoes.cpython-314.pyc
+testes/.gitignore
+agenda.db
